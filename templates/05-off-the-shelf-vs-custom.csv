@@ -1,0 +1,11 @@
+#,Statement,Workflow 1,Workflow 2,Workflow 3,Notes
+1,The workflow touches three or more systems,,,,Score 0 (untrue) / 1 (partly true) / 2 (clearly true)
+2,"It must write into systems, not only read from them",,,,
+3,More than one in ten runs needs a person to fix it,,,,
+4,Some steps need approval or an audit trail,,,,
+5,Your tool bill is rising faster than your volume,,,,
+6,Your team keeps a spreadsheet to patch the process,,,,
+7,Poor data quality regularly stops the workflow,,,,
+8,You need to own or host the workflow yourself,,,,
+,Total (max 16),,,,"0-5: stay with off-the-shelf and tune it; 6-10: try the simpler steps first and cost a custom option for comparison; 11-16: a custom or managed option is probably worth scoping (rule of thumb, not an industry standard)"
+,,,,,Template by XZOLA https://xzola.ai/ (CC BY 4.0)
