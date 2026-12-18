@@ -60,19 +60,31 @@ These are invented teaching numbers, not benchmarks. The automation has no setup
 
 ## Sensitivity check
 
-Recalculate the capacity monthly net with each input moved by 20% in the unfavourable direction. Example values are for the inputs above.
+Recalculate the capacity monthly net with each input moved by 20% in the unfavourable direction, one at a time, keeping the others as they are. Then look at the worst of the five.
 
-| Change | Capacity net (example) | Yours |
-|---|---|---|
-| Fewer cases (N × 0.8) | −$80 | |
-| Less time saved per case (m × 0.8) | −$80 | |
-| More review time (R × 1.2) | −$50 | |
-| Higher running cost (C × 1.2) | −$66 | |
-| Lower value of an hour (V × 0.8) | −$60 | |
+| Change | Example as given (review 4 h) | Example with review 2 h | Yours |
+|---|---|---|---|
+| Fewer cases (N × 0.8) | −$80 | −$30 | |
+| Less time saved per case (m × 0.8) | −$80 | −$30 | |
+| More review time (R × 1.2) | −$50 | +$10 | |
+| Higher running cost (C × 1.2) | −$66 | −$16 | |
+| Lower value of an hour (V × 0.8) | −$60 | −$20 | |
+| **Capacity net before any change** | **−$30** | **+$20** | |
+| **Verdict** | Already not positive | Fragile | |
 
-If the capacity net turns negative under one realistic change, treat the case as uncertain. Narrow the scope or reduce review time before committing.
+**How to read the verdict** (the spreadsheet shows the same three readings):
+
+- **Already not positive:** the capacity net is $0 or less with your inputs as they are. The 20% test adds nothing; improve the base case first, for example by cutting review time.
+- **Fragile:** the capacity net is positive now, but at least one 20% change makes it negative. Treat the case as uncertain: narrow the scope or reduce review time before committing.
+- **Robust:** the capacity net stays at $0 or more under every single 20% change.
+
+The check covers the capacity view only. Judge the cash view on its own.
 
 ## What this model leaves out
 
 - **Quality effects:** faster replies, fewer errors. Track them separately; don't add them in as money without evidence.
 - **The baseline:** measure the "before" numbers over one full cycle of the process (for finance, a whole month including month-end), not a quiet week.
+
+---
+
+<sub>Template by [XZOLA](https://xzola.ai/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may adapt and share it; please keep this credit.</sub>

@@ -39,3 +39,7 @@ The same sheet is available as a spreadsheet with automatic totals, ranking and 
 ## Typical first candidates
 
 Replying to new enquiries, weekly reporting, chasing missing documents, preparing records for review.
+
+---
+
+<sub>Template by [XZOLA](https://xzola.ai/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may adapt and share it; please keep this credit.</sub>

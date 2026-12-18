@@ -46,3 +46,7 @@ Map at least one of each path, and pay most attention to the last two: a gap tha
 - **Included:** the most common version of the task.
 - **Routed to a person:** everything else, at first.
 - **Widen when:** the common cases are handled reliably. Write down how you will measure "reliably" before launch.
+
+---
+
+<sub>Template by [XZOLA](https://xzola.ai/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may adapt and share it; please keep this credit.</sub>
